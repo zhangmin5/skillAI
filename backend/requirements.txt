@@ -1,0 +1,51 @@
+# FastAPI & ASGI
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+python-multipart==0.0.20
+
+# Database
+sqlalchemy[asyncio]==2.0.36
+asyncpg==0.30.0
+alembic==1.14.1
+pgvector==0.3.6
+
+# Redis
+redis==5.2.1
+
+# Task Queue
+celery[redis]==5.4.0
+
+# Auth & Security
+pyjwt[crypto]==2.10.1
+passlib[bcrypt]==1.7.4
+cryptography==44.0.0
+
+# Settings
+pydantic==2.10.4
+pydantic-settings==2.7.1
+
+# HTTP Client
+httpx==0.28.1
+
+# LLM SDKs
+openai==1.59.5
+anthropic==0.42.0
+dashscope==1.20.14
+zhipuai==2.1.5.20230904
+volcengine-python-sdk==1.0.0
+
+# SSE
+sse-starlette==2.2.1
+
+# Monitoring & Logging
+structlog==24.4.0
+
+# Utils
+python-dateutil==2.9.0
+tenacity==9.0.0
+
+# Testing
+pytest==8.3.4
+pytest-asyncio==0.24.0
+pytest-cov==6.0.0
+httpx==0.28.1
